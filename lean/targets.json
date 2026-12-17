@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "5e73feaa63b52028068ba241abfc62e08b367b474e7ba83fb2a54c24768fbb0b",
-      "source": {
-        "revision": "55aa33ba717c9ae9bf7d25bf1ae9ae22a8ce2635",
-        "path": "README.md",
-        "sha256": "b1b7b7e24f8082857868bed57eb67f47a0bc10110e735a6c026d33360f5c2855",
-        "authors": [
-          "P. V. Shumyatsky"
-        ],
-        "locator": "ConjectureBench, kourovka-main-12-100, statement.text, line 1 before the signature",
-        "prior_credit": "P. V. Shumyatsky posed Problem 12.100 in the Kourovka Notebook. The catalog entry is from Bespoke Labs. A. I. Sozutov obtained a positive result under an extra condition on subgroups invariant under the square of the automorphism."
-      },
       "reading": {
         "en": {
           "statement": "Suppose every element of a group $G$ has finite order. If $G$ admits an automorphism of order four whose only fixed point is the identity, is every finitely generated subgroup of $G$ finite?",
@@ -35,7 +23,43 @@
           "title": "有四阶正则自同构的周期群是否局部有限？",
           "value": "Sozutov 的定理 2 处理了不存在无限初等阿贝尔子群在自同构的平方下保持不变的情形。若存在这样的子群，还能推出局部有限性吗？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "An involution alone does not meet the order requirement. The automorphism on the group of order five can be combined with negation on the group of order three. On that product its square fixes the whole second factor.",
+        "correspondence": {
+          "conclusion": "Every finitely generated subgroup of the given group is finite.",
+          "correspondence": "The order is computed in the group of automorphisms. The fixed point implication applies to the chosen automorphism alone. The final universal quantifier ranges over all finite subsets, and Subgroup.closure gives precisely the subgroup each generates.",
+          "definitions": "Periodic means that every element has finite order. Regular means that the fixed subgroup is trivial. Locally finite means that every finite subset generates a finite subgroup.",
+          "hypotheses": "The orders of elements of $G$ need not have a common bound. The automorphism $\\varphi$ has order exactly four. Only $\\varphi$ itself is required to have no nonidentity fixed points. Its square may fix nonidentity elements.",
+          "reviewer": "site-review-eyDhL74dYD85PAY5sv-5esnpB8ixCHZqEe-p_37jluA",
+          "scope": "No common exponent, restriction on element orders, or extra hypothesis on invariant subgroups is assumed.",
+          "source_statement": "Is every periodic group with a regular automorphism of order 4 locally finite?"
+        },
+        "dependencies": "Mathlib MulAut, orderOf, IsOfFinOrder, Set.Finite, Subgroup.closure and Finite.",
+        "domains": "Arbitrary groups, including infinite groups of unbounded exponent.",
+        "evidence": {
+          "audit_sha256": "ceb56cfe43d877bb39d19413ee7102c98da515684a9410ebef3a27fcef9baa58",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9944dcc4cafc8d76ade48c77acbaa343cffcb4633436aa54580901c011b63972"
+        },
+        "nonvacuity": "Multiplication by two on the additive group of integers modulo five is an automorphism of order four whose only fixed point is zero.",
+        "preparer": "site-publication-55aa33ba717c9ae9bf7d25bf1ae9ae22a8ce2635",
+        "reviewer": "site-review-eyDhL74dYD85PAY5sv-5esnpB8ixCHZqEe-p_37jluA",
+        "source_sha256": "b1b7b7e24f8082857868bed57eb67f47a0bc10110e735a6c026d33360f5c2855",
+        "target_digest": "5e73feaa63b52028068ba241abfc62e08b367b474e7ba83fb2a54c24768fbb0b"
+      },
+      "source": {
+        "authors": [
+          "P. V. Shumyatsky"
+        ],
+        "locator": "ConjectureBench, kourovka-main-12-100, statement.text, line 1 before the signature",
+        "path": "README.md",
+        "prior_credit": "P. V. Shumyatsky posed Problem 12.100 in the Kourovka Notebook. The catalog entry is from Bespoke Labs. A. I. Sozutov obtained a positive result under an extra condition on subgroups invariant under the square of the automorphism.",
+        "revision": "55aa33ba717c9ae9bf7d25bf1ae9ae22a8ce2635",
+        "sha256": "b1b7b7e24f8082857868bed57eb67f47a0bc10110e735a6c026d33360f5c2855"
+      },
+      "state": "ready",
+      "target_digest": "5e73feaa63b52028068ba241abfc62e08b367b474e7ba83fb2a54c24768fbb0b"
     }
   }
 }
