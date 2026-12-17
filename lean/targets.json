@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-173118-DE8B-PeriodicGroupRegularOrderFour",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5e73feaa63b52028068ba241abfc62e08b367b474e7ba83fb2a54c24768fbb0b",
+      "source": {
+        "revision": "55aa33ba717c9ae9bf7d25bf1ae9ae22a8ce2635",
+        "path": "README.md",
+        "sha256": "b1b7b7e24f8082857868bed57eb67f47a0bc10110e735a6c026d33360f5c2855",
+        "authors": [
+          "P. V. Shumyatsky"
+        ],
+        "locator": "ConjectureBench, kourovka-main-12-100, statement.text, line 1 before the signature",
+        "prior_credit": "P. V. Shumyatsky posed Problem 12.100 in the Kourovka Notebook. The catalog entry is from Bespoke Labs. A. I. Sozutov obtained a positive result under an extra condition on subgroups invariant under the square of the automorphism."
+      },
+      "reading": {
+        "en": {
+          "statement": "Suppose every element of a group $G$ has finite order. If $G$ admits an automorphism of order four whose only fixed point is the identity, is every finitely generated subgroup of $G$ finite?",
+          "title": "Local finiteness of periodic groups with a regular automorphism of order four",
+          "value": "Sozutov’s Theorem 2 covers groups with no infinite elementary abelian subgroup invariant under the square of the automorphism. Can local finiteness still be deduced when such a subgroup exists?"
+        },
+        "zh": {
+          "statement": "设群 $G$ 的每个元素都有有限阶。若 $G$ 有一个四阶自同构，且它只固定单位元，那么 $G$ 的每个有限生成子群都有限吗？",
+          "title": "有四阶正则自同构的周期群是否局部有限？",
+          "value": "Sozutov 的定理 2 处理了不存在无限初等阿贝尔子群在自同构的平方下保持不变的情形。若存在这样的子群，还能推出局部有限性吗？"
+        }
+      }
+    }
+  }
 }
